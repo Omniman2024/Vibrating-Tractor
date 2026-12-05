@@ -6,6 +6,7 @@ A numerical and analytical study of the vertical bounce and pitch vibration dyna
 
 ## Table of Contents
 
+
 1. [Repository Structure](#repository-structure)
 2. [Mathematical Formulation](#mathematical-formulation)
    - [Governing Equations of Motion](#governing-equations-of-motion)
